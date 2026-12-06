@@ -1,0 +1,19 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <resource>
+        <name>Relaxation</name>
+        <description>Simple activities like deep breathing and quiet time can help you relax.</description>
+        <tip>Take a few slow breaths and give yourself some quiet time.</tip>
+    </resource>
+    <resource>
+        <name>Healthy Sleep</name>
+        <description>A regular sleep routine can support rest and daily well-being.</description>
+        <tip>Try to sleep and wake up at a regular time.</tip>
+    </resource>
+    <resource>
+        <name>Social Support</name>
+        <description>Staying connected with trusted people can provide support.</description>
+        <tip>Talk to a trusted person when you need support.</tip>
+    </resource>
+</resources>
